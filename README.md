@@ -3,12 +3,9 @@
 Прошивка АСТ на платформе Pololu Romi 2WD-2WS + NUCLEO-F401RE,
 Mbed OS 6.17 LTS. Управление по USB или TCP через ESP8266.
 
-## Сборка
+## Wi-Fi
 
-Keil Studio Cloud → File → Import Project → from URL → URL этого репо
-→ target NUCLEO-F401RE → Build.
-
-Wi-Fi настраивается в `mbed_app.json` (`wifi-ssid`, `wifi-password`,
+Настраивается в `mbed_app.json` (`wifi-ssid`, `wifi-password`,
 `tcp-port`). Пустой SSID — модуль не подключается, остальное работает.
 
 ## Пины
