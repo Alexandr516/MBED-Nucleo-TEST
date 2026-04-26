@@ -1,0 +1,28 @@
+{
+    "config": {
+        "wifi-ssid": {
+            "help": "SSID Wi-Fi сети для ESP8266",
+            "value": "\"\""
+        },
+        "wifi-password": {
+            "help": "Пароль Wi-Fi сети",
+            "value": "\"\""
+        },
+        "tcp-port": {
+            "help": "TCP-порт сервера на тележке",
+            "value": "8888"
+        }
+    },
+    "target_overrides": {
+        "*": {
+            "platform.stdio-baud-rate": 115200,
+            "platform.default-serial-baud-rate": 115200,
+            "target.printf_lib": "std",
+            "platform.stdio-buffered-serial": false,
+            "platform.stdio-flush-at-exit": false
+        },
+        "NUCLEO_F401RE": {
+            "target.macros_add": ["MBED_HEAP_STATS_ENABLED=0"]
+        }
+    }
+}
